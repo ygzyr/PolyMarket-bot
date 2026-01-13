@@ -119,4 +119,11 @@ polymarket-bot/
 This software trades with **REAL MONEY**. It is provided "AS IS", without warranty of any kind. The developer is not responsible for any financial losses incurred. It is strongly recommended to test with small amounts or in a simulated environment before deploying with significant capital.
 
 ---
+
+## 👤 Author
+
+**Yusuf Yağız**
+- GitHub: [@yusufyagiz](https://github.com/yusufyagiz)
+
+---
 **License**: MIT

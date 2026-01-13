@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import { Power, AlertTriangle, Globe, History, TrendingUp, FlaskConical, Settings, Activity, Wallet, Shield } from "lucide-react";
+import { Power, AlertTriangle, Globe, History, TrendingUp, FlaskConical, Settings, Activity, Wallet, Shield, Github } from "lucide-react";
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, AreaChart, Area } from 'recharts';
 import confetti from 'canvas-confetti';
 
@@ -454,6 +454,16 @@ export default function App() {
               {t.paperMode}
             </div>
           )}
+
+          <a
+            href="https://github.com/yusufyagiz"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2 rounded-lg border border-slate-700 bg-slate-800/50 px-3 py-1.5 text-xs font-bold text-slate-400 transition-all hover:bg-slate-800 hover:text-white"
+          >
+            <Github className="size-3.5" />
+            <span className="hidden sm:inline">Developer</span>
+          </a>
 
           <div className="flex items-center gap-1 rounded-lg border border-slate-700 bg-slate-800/50 p-1">
             {["tr", "en", "de"].map((lang) => (
