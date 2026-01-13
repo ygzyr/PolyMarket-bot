@@ -265,7 +265,7 @@ if __name__ == '__main__':
     port = config.FLASK_PORT
     print(f"""
     ╔════════════════════════════════════════╗
-    ║   Polymarket Trading Bot - Control    ║
+    ║   Polymarket Trading Bot - Control     ║
     ║            Panel Started               ║
     ╚════════════════════════════════════════╝
     

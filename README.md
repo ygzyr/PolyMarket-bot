@@ -122,8 +122,8 @@ This software trades with **REAL MONEY**. It is provided "AS IS", without warran
 
 ## 👤 Author
 
-**Yusuf Yağız**
-- GitHub: [@yusufyagiz](https://github.com/yusufyagiz)
+**ygzyr**
+- GitHub: [@ygzyr](https://github.com/ygzyr)
 
 ---
 **License**: MIT
