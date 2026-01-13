@@ -41,7 +41,7 @@ This project provides a sleek React-based dashboard to manage the bot, monitor p
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/yourusername/polymarket-bot.git
+   git clone https://github.com/ygzyr/polymarket-bot.git
    cd polymarket-bot
    ```
 
